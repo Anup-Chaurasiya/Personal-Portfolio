@@ -17,7 +17,7 @@ const EXPERIENCES = [
     company: "Digimoksha Solutions",
     role: "Software Engineer",
     product: "SkillMoksha — Real-time AI Voice Interviewer & Hiring Engine",
-    duration: "Jun 2025 – Nov 2026",
+    duration: "Jul 2025 – Nov 2026",
     statusBadge: "COMPLETED",
     statusColor: "cyan",
     metrics: [
