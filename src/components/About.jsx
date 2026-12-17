@@ -126,7 +126,7 @@ const About = () => {
                 high concurrency.
               </p>
               <p className="text-slate-400">
-                At Krut AI, I engineered conversational turn-taking, audio
+                At Digimoksha Solutions, I engineered conversational turn-taking, audio
                 streaming buffers, and interruption detection for our live voice
                 interviewer. I independently built Twerz as a personal project,
                 an AI career application used by 10+ people for resume tailoring,
