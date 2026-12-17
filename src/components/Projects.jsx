@@ -36,7 +36,7 @@ const PROJECTS = [
     github: "https://github.com/Anup-Chaurasiya/SkillMoksha",
     live: "https://app.skillmoksha.ai",
     description:
-      "Built at Krut AI: a real-time voice interviewer platform with LiveKit WebRTC audio streaming, VAD silence turn-taking, interruption handling, and proctoring. Cut pipeline latency by 30%, reduced candidate no-shows by 40%, and reduced manual recruiter effort by 75%.",
+      "Built at Digimoksha Solutions: a real-time voice interviewer platform with LiveKit WebRTC audio streaming, VAD silence turn-taking, interruption handling, and proctoring. Cut pipeline latency by 30%, reduced candidate no-shows by 40%, and reduced manual recruiter effort by 75%.",
   },
   {
     id: "twerz",
