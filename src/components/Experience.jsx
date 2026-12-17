@@ -14,7 +14,7 @@ import {
 const EXPERIENCES = [
   {
     id: "krut-ai",
-    company: "Krut AI",
+    company: "Digimoksha Solutions",
     role: "Software Engineer",
     product: "SkillMoksha — Real-time AI Voice Interviewer & Hiring Engine",
     duration: "Jun 2025 – Nov 2026",
@@ -121,7 +121,7 @@ const Experience = () => {
             </span>
           </h2>
           <p className="mt-3 text-slate-400 max-w-2xl text-base sm:text-lg">
-            Engineering contributions and measurable outcomes from my work at Krut AI and internship at Upsellity AI.
+            Engineering contributions and measurable outcomes from my work at Digimoksha Solutions and internship at Upsellity AI.
           </p>
         </div>
 
