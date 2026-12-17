@@ -59,7 +59,7 @@ const Hero = () => {
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
               I build production real-time voice AI systems, multi-agent RAG platforms,
               and scalable full-stack web applications. I built voice
-              pipelines at <span className="text-white font-medium">Krut AI</span> and
+              pipelines at <span className="text-white font-medium">Digimoksha Solutions</span> and
               independently built <span className="text-white font-medium">Twerz</span> as a personal project.
             </p>
 
@@ -204,7 +204,7 @@ const Hero = () => {
                 <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-1">
                   <div className="flex items-center justify-between">
                     <span className="font-semibold text-white">Real-Time Voice AI</span>
-                    <span className="text-[10px] text-slate-400">Krut AI</span>
+                    <span className="text-[10px] text-slate-400">Digimoksha Solutions</span>
                   </div>
                   <p className="text-slate-400 leading-relaxed">
                     LiveKit & WebRTC audio streaming, VAD turn-taking, and OpenAI Realtime API cutting latency by 30%.
